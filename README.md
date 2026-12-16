@@ -1,2 +1,53 @@
-# OTT-Platform-Content-Analysis
-OTT Content Analysis using SQL, Python and Power BI
+# OTT Platform Content Intelligence Analysis
+
+## Project Overview
+An end-to-end data analytics project that analyses content across four major OTT platforms: Netflix, Amazon Prime Video, Disney+ Hotstar, and Hulu.
+
+The objective is to identify content distribution patterns, platform-wise trends, movie and TV show characteristics, and insights that support data-driven content decisions.
+
+## Business Objectives
+- Compare content libraries across OTT platforms.
+- Analyse the distribution of Movies and TV Shows.
+- Identify content release trends.
+- Understand audience content ratings.
+- Analyse movie durations and TV show seasons.
+- Examine content addition trends over time.
+
+## Platforms Analysed
+- Netflix
+- Amazon Prime Video
+- Disney+ Hotstar
+- Hulu
+
+## Tools & Technologies
+- SQL Server – Data cleaning and querying
+- Python – Data analysis using Pandas, NumPy and Matplotlib
+- Microsoft Excel – Data validation and reporting
+- Power BI – Interactive dashboard development
+
+## Project Workflow
+1. Data collection and staging.
+2. Data cleaning and transformation using SQL.
+3. Data quality validation.
+4. Exploratory data analysis using Python.
+5. Data visualization.
+6. Interactive dashboard development using Power BI.
+
+## Key Analysis Areas
+- Platform-wise content distribution
+- Movie vs TV Show comparison
+- Release year analysis
+- Content ratings analysis
+- Movie duration analysis
+- TV show seasons analysis
+- Content age analysis
+- Content addition trends
+
+## Dataset Summary
+The consolidated cleaned dataset contains 22,998 records across four OTT platforms.
+
+## Project Status
+Completed: SQL data cleaning, Python exploratory analysis and Power BI dashboard development.
+
+## Author
+Data Analytics Portfolio Project
