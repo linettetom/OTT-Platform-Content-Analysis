@@ -43,6 +43,12 @@ The objective is to identify content distribution patterns, platform-wise trends
 - Content age analysis
 - Content addition trends
 
+## Power BI Dashboard Preview
+
+OTT Dashboard Overview
+
+OTT Dashboard Insights
+
 ## Dataset Summary
 The consolidated cleaned dataset contains 22,998 records across four OTT platforms.
 
