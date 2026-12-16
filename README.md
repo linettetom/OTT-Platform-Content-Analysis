@@ -63,15 +63,18 @@ Data Analytics Portfolio Project
 
 ## Repository Structure
 
-```text
-OTT-Platform-Content-Analysis/
-│
-├── Documentation/
-├── Logos/
-├── PowerBI/
-├── Python/
-├── SQL/
-├── Screenshots/
-└── README.md
-```
+The repository is organized by the stages of the analytics workflow, keeping the analysis scripts, dashboard files and supporting documentation easy to access.
+
+| Folder / File | Purpose |
+|---|---|
+| **Documentation** | Detailed project report covering methodology, analysis, findings and recommendations. |
+| **Logos** | Visual assets used in the project presentation. |
+| **PowerBI** | Interactive OTT dashboard file and exported PDF report. |
+| **Python** | Jupyter Notebook containing data exploration, statistical analysis and visualizations. |
+| **SQL** | SQL scripts used for data preparation, cleaning, transformation and analysis. |
+| **Screenshots** | Dashboard overview and analytical insight screenshots. |
+| **README.md** | Project introduction, objectives, tools and key outcomes. |
+
+
+
 
