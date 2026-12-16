@@ -59,3 +59,19 @@ Completed: SQL data cleaning, Python exploratory analysis and Power BI dashboard
 
 ## Author
 Data Analytics Portfolio Project
+
+
+## Repository Structure
+
+```text
+OTT-Platform-Content-Analysis/
+│
+├── Documentation/
+├── Logos/
+├── PowerBI/
+├── Python/
+├── SQL/
+├── Screenshots/
+└── README.md
+```
+
